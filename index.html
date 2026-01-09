@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mobile Phone Website</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 40px;
+
+        /* 📱 Mobile wallpaper background */
+        background-image: linear-gradient(
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        ),
+        url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+    }
+
+    h1 {
+        color: #fff;
+    }
+
+    p {
+        color: #eee;
+    }
+
+    /* Hide radio buttons */
+    input[type="radio"] {
+        display: none;
+    }
+
+    /* Button style */
+    label {
+        display: inline-block;
+        padding: 15px 30px;
+        margin: 15px;
+        background: #007bff;
+        color: Yellow;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    label:hover {
+        background: #0056b3;
+    }
+
+    /* Sections hidden by default */
+    .brands {
+        display: none;
+        margin-top: 30px;
+    }
+
+    /* Show section when selected */
+    #android:checked ~ .android-brands {
+        display: block;
+    }
+
+    #apple:checked ~ .apple-brands {
+        display: block;
+    }
+
+    .card {
+        display: inline-block;
+        background: white;
+        padding: 20px;
+        margin: 10px;
+        width: 150px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        font-weight: bold;
+        color: #333;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        transition: 0.3s;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>📱 A to Z Mobile Store</h1>
+<p>Select Mobile Platform</p>
+
+<!-- Radio Buttons -->
+<input type="radio" name="phone" id="android">
+<input type="radio" name="phone" id="apple">
+
+<!-- Buttons -->
+<label for="android">Android</label>
+<label for="apple">Apple</label>
+
+<!-- Android -->
+<div class="brands android-brands">
+    <h2>Android Brands</h2>
+    <div class="card"><a href="Samsung.html">Samsung</a></div>
+    <div class="card"><a href="Oneplus.html">Oneplus</a></div>
+    <div class="card">Xiaomi</div>
+    <div class="card">Oppo</div>
+    <div class="card">Realme</div>
+    <div class="card">IQOO</div>
+    <div class="card">Nothing</div>
+    <div class="card">Honor</div>
+</div>
+
+<!-- Apple -->
+<div class="brands apple-brands">
+    <h2>Apple iPhones</h2>
+    <div class="card">iPhone 13</div>
+    <div class="card">iPhone 13 Pro</div>
+    <div class="card">iPhone 14</div>
+    <div class="card">iPhone 14 Pro</div>
+    <div class="card">iPhone 15</div>
+    <div class="card">iPhone 15 Pro</div>
+    <div class="card">iPhone 16</div>
+    <div class="card">iPhone 16 Pro</div>
+</div>
+
+</body>
+</html>
